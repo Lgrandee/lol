@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sitemap Wireframe — Dashboard & Modules</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Sitemap Wireframe</h1>
+    <p class="muted">Visuele weergave van pagina's en modules voor ontwerp & development</p>
+  </header>
+
+  <main class="container">
+    <aside class="sidenav">
+      <h2>Hoofdsecties</h2>
+      <nav>
+        <ul>
+          <li>Authenticatie & Toegang</li>
+          <li>Dashboards (per rol)</li>
+          <li>Klantenbeheer</li>
+          <li>Offertes & Contracten</li>
+          <li>Facturatie</li>
+          <li>Producten & Voorraad</li>
+          <li>Ticketsysteem & Service</li>
+          <li>Installatie & Onderhoud</li>
+          <li>Rapportage & Statistieken</li>
+        </ul>
+      </nav>
+      <div class="role-switch">
+        <label for="role">Bekijk dashboard als:</label>
+        <select id="role">
+          <option value="sales">Sales</option>
+          <option value="finance">Finance</option>
+          <option value="inkoop">Inkoop</option>
+          <option value="maintenance">Maintenance</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+    </aside>
+
+    <section class="content">
+      <section class="panel">
+        <h3>Authenticatie & Toegang</h3>
+        <div class="row">
+          <div class="card">
+            <strong>Inlogpagina</strong>
+            <div class="placeholder form"><span>Email</span><span>Wachtwoord</span><button>Inloggen</button></div>
+          </div>
+          <div class="card">
+            <strong>Rollenbeheer</strong>
+            <div class="placeholder small">Sales, Finance, Inkoop, Maintenance, Admin</div>
+          </div>
+          <div class="card">
+            <strong>Gebruikersbeheer</strong>
+            <div class="placeholder small">Aanmaken / Bewerken / Verwijderen</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="dashboards">
+        <h3>Dashboards (per rol)</h3>
+        <div class="row">
+          <div class="card dashboard-card" data-role="sales">
+            <h4>Sales Dashboard</h4>
+            <ul>
+              <li>Offertes overzicht</li>
+              <li>Klanten</li>
+              <li>Nieuwe offerte</li>
+            </ul>
+          </div>
+          <div class="card dashboard-card" data-role="finance">
+            <h4>Finance Dashboard</h4>
+            <ul>
+              <li>Facturen</li>
+              <li>Nieuwe factuur</li>
+              <li>Statistieken</li>
+            </ul>
+          </div>
+          <div class="card dashboard-card" data-role="inkoop">
+            <h4>Inkoop Dashboard</h4>
+            <ul>
+              <li>Producten & voorraad</li>
+              <li>Nieuw product</li>
+            </ul>
+          </div>
+          <div class="card dashboard-card" data-role="maintenance">
+            <h4>Maintenance Dashboard</h4>
+            <ul>
+              <li>Storingsaanvragen</li>
+              <li>Installaties</li>
+              <li>Filter op status</li>
+            </ul>
+          </div>
+          <div class="card dashboard-card" data-role="admin">
+            <h4>Admin Dashboard</h4>
+            <ul>
+              <li>Volledige toegang</li>
+              <li>Statistieken</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Klantenbeheer</h3>
+        <div class="row">
+          <div class="card large">
+            <strong>Klantenoverzicht</strong>
+            <div class="placeholder table">Lijst met zoekfunctie</div>
+          </div>
+          <div class="card large">
+            <strong>Klantdetailpagina</strong>
+            <div class="placeholder">Offertes, Contracten, Notities, BKR-status, Facturen</div>
+            <button class="action">BKR-check</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Offertes & Contracten</h3>
+        <div class="row">
+          <div class="card">
+            <strong>Offerte aanmaken</strong>
+            <div class="placeholder form">Formulier velden + product selector</div>
+          </div>
+          <div class="card">
+            <strong>Offerte overzicht</strong>
+            <div class="placeholder table">Filter op status</div>
+          </div>
+          <div class="card">
+            <strong>Digitale handtekening (klant)</strong>
+            <div class="placeholder small">Unieke acceptatie link</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Facturatie</h3>
+        <div class="row">
+          <div class="card">
+            <strong>Factuur overzicht</strong>
+            <div class="placeholder table">Concept / Verzonden / Betaald</div>
+          </div>
+          <div class="card">
+            <strong>Factuur aanmaken</strong>
+            <div class="placeholder form">Aansluitkosten, lijnen, metadata</div>
+          </div>
+          <div class="card">
+            <strong>Creditnota</strong>
+            <div class="placeholder small">Crediteren van fouten</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Producten & Voorraad</h3>
+        <div class="row">
+          <div class="card large">
+            <strong>Producten overzicht</strong>
+            <div class="placeholder table">Naam / Prijs / Categorie / Voorraad</div>
+          </div>
+          <div class="card">
+            <strong>Voorraad meldingen</strong>
+            <div class="placeholder small">Lage voorraad waarschuwingen</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Ticketsysteem & Service</h3>
+        <div class="row">
+          <div class="card">
+            <strong>Ticket overzicht</strong>
+            <div class="placeholder table">Filters: status, afdeling, medewerker</div>
+          </div>
+          <div class="card">
+            <strong>Ticket detail</strong>
+            <div class="placeholder">Toewijzing, status updates, notities</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Installatie & Onderhoud</h3>
+        <div class="row">
+          <div class="card">
+            <strong>Installatie overzicht</strong>
+            <div class="placeholder table">Geplande / Voltooide</div>
+          </div>
+          <div class="card">
+            <strong>Onderhoud planning</strong>
+            <div class="placeholder small">Automatisch 2x per jaar per contract</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Rapportage & Statistieken</h3>
+        <div class="row">
+          <div class="card">
+            <strong>Algemene statistieken</strong>
+            <div class="placeholder chart">Offertes, facturen, tickets per maand/kwartaal</div>
+          </div>
+          <div class="card">
+            <strong>Sales & Finance rapportage</strong>
+            <div class="placeholder small">Conversie, omzet, openstaande facturen</div>
+          </div>
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+  <footer class="footer">Wireframe gegenereerd — gebruik dit bestand om UI/UX wireframes te bouwen.</footer>
+
+  <script>
+    // Simple role switching for dashboard view
+    const select = document.getElementById('role');
+    const cards = document.querySelectorAll('.dashboard-card');
+    function showRole(role){
+      cards.forEach(c=>{
+        c.style.display = c.dataset.role === role ? 'block' : 'none';
+      });
+    }
+    select.addEventListener('change', e=> showRole(e.target.value));
+    // initial
+    showRole(select.value);
+  </script>
+</body>
+</html>

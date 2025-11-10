@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sales Dashboard</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Figma Frame: Header -->
+  <header class="topbar" id="header-dashboard-sales">
+    <h1>Sales Dashboard</h1>
+  </header>
+
+  <!-- Figma Frame: Main Content -->
+  <main class="container" id="main-dashboard-sales">
+    <section class="content" id="sales-dashboard-section">
+      
+      <!-- Figma Component: Stats Cards -->
+      <div class="stats-grid" data-figma="stats-cards">
+        <div class="stat-card" data-card="offertes">
+          <h4>Offertes deze maand</h4>
+          <p class="stat-number">24</p>
+          <span class="stat-change positive">+12%</span>
+        </div>
+        <div class="stat-card" data-card="conversie">
+          <h4>Conversie ratio</h4>
+          <p class="stat-number">68%</p>
+          <span class="stat-change positive">+5%</span>
+        </div>
+        <div class="stat-card" data-card="klanten">
+          <h4>Nieuwe klanten</h4>
+          <p class="stat-number">8</p>
+          <span class="stat-change neutral">0%</span>
+        </div>
+      </div>
+      
+      <div class="panel" id="sales-panel" data-component="sales-overview">
+        <h3>Overzicht offertes & klanten</h3>
+        <div class="placeholder table">Offertes, klanten, notities</div>
+        <button class="action" id="btn-new-offerte" data-action="new-offerte">+ Nieuwe offerte</button>
+        <p class="muted">Terug naar <a href="sitemap-wireframe.html">wireframe</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

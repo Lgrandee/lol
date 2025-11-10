@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sitemap Index — Export naar Figma</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .page-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:24px}
+    .page-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:16px;transition:all .2s}
+    .page-card:hover{border-color:var(--accent);box-shadow:0 4px 12px rgba(0,0,0,.08)}
+    .page-card h4{margin:0 0 8px;font-size:15px;color:#111}
+    .page-card p{margin:0 0 12px;font-size:13px;color:var(--muted)}
+    .page-card a{display:inline-block;padding:8px 12px;background:var(--accent);color:#fff;text-decoration:none;border-radius:6px;font-size:13px}
+    .page-card a:hover{background:#1d4ed8}
+    .category-section{margin-bottom:32px}
+    .export-notice{background:#eff6ff;border:1px solid #3b82f6;padding:16px;border-radius:8px;margin-bottom:24px}
+    .export-notice h3{margin:0 0 8px;color:#1e40af;font-size:16px}
+    .export-notice p{margin:0;font-size:14px;color:#1e3a8a}
+    .export-notice a{color:#2563eb;font-weight:500}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Sitemap Index — Alle Pagina's</h1>
+    <p class="muted">Klik op een pagina om te bekijken, of gebruik deze index om te exporteren naar Figma</p>
+  </header>
+
+  <main class="container">
+    <section class="content">
+      
+      <div class="export-notice">
+        <h3>📤 Exporteren naar Figma</h3>
+        <p>Zie <a href="FIGMA_EXPORT.md" target="_blank">FIGMA_EXPORT.md</a> voor instructies hoe je deze pagina's exporteert naar Figma met html.to.design of Anima plugin.</p>
+      </div>
+
+      <!-- Authenticatie -->
+      <div class="category-section">
+        <h2>🔐 Authenticatie & Toegang</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Inlogpagina</h4>
+            <p>E-mail + wachtwoord login voor medewerkers</p>
+            <a href="auth_login.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Rollenbeheer</h4>
+            <p>Overzicht en beheer van rollen</p>
+            <a href="auth_roles.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Gebruikersbeheer</h4>
+            <p>Aanmaken, bewerken en verwijderen van accounts</p>
+            <a href="auth_users.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dashboards -->
+      <div class="category-section">
+        <h2>📊 Dashboards (per rol)</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Sales Dashboard</h4>
+            <p>Offertes, klanten, nieuwe offerte aanmaken</p>
+            <a href="dashboard_sales.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Finance Dashboard</h4>
+            <p>Facturen, nieuwe factuur, statistieken</p>
+            <a href="dashboard_finance.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Inkoop Dashboard</h4>
+            <p>Producten, voorraad, nieuwe producten</p>
+            <a href="dashboard_inkoop.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Maintenance Dashboard</h4>
+            <p>Storingsaanvragen, installaties, onderhoud</p>
+            <a href="dashboard_maintenance.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Admin Dashboard</h4>
+            <p>Volledige toegang tot alle modules</p>
+            <a href="dashboard_admin.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Klantenbeheer -->
+      <div class="category-section">
+        <h2>👥 Klantenbeheer</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Klantenoverzicht</h4>
+            <p>Lijst van alle klanten met zoekfunctie</p>
+            <a href="klanten_overzicht.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Klantdetailpagina</h4>
+            <p>Alle klantinfo, offertes, BKR-status, facturen</p>
+            <a href="klant_detail.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offertes & Contracten -->
+      <div class="category-section">
+        <h2>📝 Offertes & Contracten</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Offerte aanmaken</h4>
+            <p>Formulier voor Sales om offerte op te stellen</p>
+            <a href="offerte_create.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Offerte overzicht</h4>
+            <p>Lijst van alle offertes met status filter</p>
+            <a href="offerte_list.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Offerte bewerken</h4>
+            <p>Wijzigen van bestaande offertes</p>
+            <a href="offerte_edit.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Offerte goedkeuren & verzenden</h4>
+            <p>Laatste controle en verzending naar klant</p>
+            <a href="offerte_approve_send.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Digitale handtekening (klant)</h4>
+            <p>Unieke link waar klant offerte accepteert</p>
+            <a href="offerte_signature.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Contract overzicht</h4>
+            <p>Actieve, verlopen en binnenkort verlopende contracten</p>
+            <a href="contract_list.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Contract detail</h4>
+            <p>Volledige contractinformatie met gegevens</p>
+            <a href="contract_detail.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Facturatie -->
+      <div class="category-section">
+        <h2>🧾 Facturatie</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Factuur overzicht</h4>
+            <p>Lijst van alle facturen met status</p>
+            <a href="factuur_list.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Factuur aanmaken</h4>
+            <p>Formulier voor aansluitkosten en facturen</p>
+            <a href="factuur_create.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Factuur bewerken</h4>
+            <p>Wijzigen van conceptfacturen</p>
+            <a href="factuur_edit.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Factuur versturen</h4>
+            <p>E-mail verzending naar klant</p>
+            <a href="factuur_send.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Creditnota aanmaken</h4>
+            <p>Crediteren van foutieve facturen</p>
+            <a href="creditnote_create.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Producten & Voorraad -->
+      <div class="category-section">
+        <h2>📦 Producten & Voorraad</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Producten overzicht</h4>
+            <p>Lijst van alle producten met naam, prijs, voorraad</p>
+            <a href="producten_list.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Product toevoegen</h4>
+            <p>Formulier voor nieuw product</p>
+            <a href="product_create.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Categorieën beheer</h4>
+            <p>Aanmaken en bewerken van productcategorieën</p>
+            <a href="categorieen.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Voorraad overzicht</h4>
+            <p>Real-time voorraadniveaus met min/max waarden</p>
+            <a href="voorraad_overzicht.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Voorraad meldingen</h4>
+            <p>Overzicht producten met lage voorraad</p>
+            <a href="voorraad_meldingen.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tickets -->
+      <div class="category-section">
+        <h2>🎫 Ticketsysteem & Service</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Ticket overzicht</h4>
+            <p>Lijst van alle tickets met filters</p>
+            <a href="tickets_list.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Ticket aanmaken</h4>
+            <p>Formulier voor nieuw ticket registreren</p>
+            <a href="ticket_create.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Ticket detail</h4>
+            <p>Volledige ticketinformatie en statusupdates</p>
+            <a href="ticket_detail.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Installatie & Onderhoud -->
+      <div class="category-section">
+        <h2>⚙️ Installatie & Onderhoud</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Installatie overzicht</h4>
+            <p>Geplande en voltooide installaties</p>
+            <a href="installatie_list.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Installatie afronden</h4>
+            <p>Registratie van voltooide installaties</p>
+            <a href="installatie_complete.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Onderhoud planning</h4>
+            <p>Automatische planning 2x per jaar</p>
+            <a href="onderhoud_planning.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Onderhoud overzicht</h4>
+            <p>Komende en uitgevoerde onderhoudsafspraken</p>
+            <a href="onderhoud_overzicht.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rapportage -->
+      <div class="category-section">
+        <h2>📈 Rapportage & Statistieken</h2>
+        <div class="page-grid">
+          <div class="page-card">
+            <h4>Algemene statistieken</h4>
+            <p>Aantal offertes, facturen, tickets per periode</p>
+            <a href="rapport_general.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Sales rapportage</h4>
+            <p>Conversieratio's, gemiddelde dealwaarde, pipeline</p>
+            <a href="rapport_sales.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Finance rapportage</h4>
+            <p>Omzet, openstaande facturen, betaalgedrag</p>
+            <a href="rapport_finance.html">Bekijk pagina →</a>
+          </div>
+          <div class="page-card">
+            <h4>Service rapportage</h4>
+            <p>Ticket response times, oplossingspercentages</p>
+            <a href="rapport_service.html">Bekijk pagina →</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    Wireframes klaar voor export naar Figma — 
+    <a href="sitemap-wireframe.html" style="color:var(--accent)">Bekijk originele wireframe</a> | 
+    <a href="FIGMA_EXPORT.md" style="color:var(--accent)">Export instructies</a>
+  </footer>
+</body>
+</html>

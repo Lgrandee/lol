@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Offerte aanmaken</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Figma Frame: Header -->
+  <header class="topbar" id="header-offerte-create">
+    <h1>Offerte aanmaken</h1>
+  </header>
+
+  <!-- Figma Frame: Main Content -->
+  <main class="container" id="main-offerte-create">
+    <section class="content" id="offerte-form-section">
+      <div class="panel" id="offerte-panel" data-component="offerte-form">
+        <h3>Formulier voor Sales</h3>
+        
+        <!-- Figma Component: Offerte Form -->
+        <form id="offerte-form" data-figma="form-component">
+          <label for="klant">Klant selecteren</label>
+          <select id="klant" name="klant">
+            <option value="">-- Kies klant --</option>
+            <option value="1">Bedrijf A</option>
+            <option value="2">Bedrijf B</option>
+          </select>
+          
+          <label for="producten">Producten</label>
+          <select id="producten" name="producten" multiple>
+            <option value="product1">Product 1</option>
+            <option value="product2">Product 2</option>
+          </select>
+          
+          <label for="prijs">Totaalprijs (excl. BTW)</label>
+          <input type="number" id="prijs" name="prijs" placeholder="€ 0,00" />
+          
+          <label for="voorwaarden">Voorwaarden</label>
+          <textarea id="voorwaarden" name="voorwaarden" rows="4" placeholder="Beschrijf voorwaarden..."></textarea>
+          
+          <label for="geldig-tot">Geldig tot</label>
+          <input type="date" id="geldig-tot" name="geldig-tot" />
+          
+          <button type="submit" id="btn-submit-offerte" data-action="create-offerte">Offerte opslaan</button>
+        </form>
+        
+        <p class="muted">Terug naar <a href="sitemap-wireframe.html">wireframe</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

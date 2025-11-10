@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Klantdetail</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Figma Frame: Header -->
+  <header class="topbar" id="header-klant-detail">
+    <h1>Klantdetail</h1>
+  </header>
+
+  <!-- Figma Frame: Main Content -->
+  <main class="container" id="main-klant-detail">
+    <section class="content" id="klant-section">
+      <div class="panel" id="klant-info-panel" data-component="customer-detail">
+        <h3>Alle klantinformatie</h3>
+        
+        <!-- Figma Component: Customer Info Grid -->
+        <div class="info-grid" data-figma="info-section">
+          <div class="info-item">
+            <strong>Naam:</strong>
+            <span>[Klant naam]</span>
+          </div>
+          <div class="info-item">
+            <strong>E-mail:</strong>
+            <span>[email@example.nl]</span>
+          </div>
+          <div class="info-item">
+            <strong>Telefoon:</strong>
+            <span>[06-12345678]</span>
+          </div>
+          <div class="info-item">
+            <strong>BKR-status:</strong>
+            <span class="status-badge">[Goedgekeurd]</span>
+          </div>
+        </div>
+        
+        <!-- Figma Component: Tabs -->
+        <div class="tabs" data-figma="tabs-component">
+          <button class="tab active" data-tab="offertes">Offertes</button>
+          <button class="tab" data-tab="contracten">Contracten</button>
+          <button class="tab" data-tab="notities">Notities</button>
+          <button class="tab" data-tab="facturen">Facturen</button>
+        </div>
+        
+        <div class="placeholder table">Overzicht geselecteerde tab</div>
+        
+        <!-- Figma Component: Action Button -->
+        <button class="action" id="btn-bkr-check" data-action="bkr-check">BKR-check uitvoeren</button>
+        
+        <p class="muted">(Wanneer geklikt: automatische BKR-check; bij afkeur een melding aan klant)</p>
+        <p class="muted">Terug naar <a href="sitemap-wireframe.html">wireframe</a></p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
